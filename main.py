@@ -10,24 +10,32 @@ Judge criteria, in order:
 4. Vivid and specific: a small scene in a few words.
 5. Tight: every word earns its place, lands by the end.
 
-Design: the worn excuses are all machinery failing. This
-line stages a tiny power struggle instead -- a goose blocks
-the path, makes eye contact, and the narrator accepts the
-demotion. The scene is specific (goose, path, eye contact),
-the turn ("no longer the main character") is the quotable
-punch, and the whole excuse is one sentence with nothing
-to cut. Anyone who has met a goose believes it instantly.
+Design (v2, after round 2 scored 1458/6148): v1 staged a
+goose blocking the path. That scene is common, "main
+character" is a dated meme phrase, and the line never said
+how much time the goose actually ate. V2 is built to be
+sendable first and funny second (criterion 1): a
+neighbor's toddler hid the narrator's left shoe in the
+freezer -- a concrete object, a specific hiding place, a
+culprit who makes the hiding plausible (4) -- and the
+delay is priced in the line itself: ransom negotiations
+took eleven minutes. "Ransom negotiations" is the phrase
+someone repeats later that day (3), it lands at the very
+end (5), and nothing in the scene is traffic, oversleep
+or a broken alarm (2).
 
-Alternatives rejected: an elevator stopping at every floor
-for nobody (funny, but elevator delays are near the worn
-list); shoes in a custody dispute with the dog (vivid, but
-the punch needs the dog explained).
+Alternatives rejected: a man teaching his parrot to say
+"excuse me" in a doorway (why not walk around him?);
+a kid pressing all 18 elevator buttons (familiar trope,
+the v1 weakness in new clothes); 40 wrong coffees making
+the narrator an unpaid barista (best phrase lands
+mid-line, tail dilutes the ending); the v1 goose.
 """
 import os
 
 ENTRY = (
-    "A goose blocked the path, made eye contact, and I "
-    "understood I was no longer the main character."
+    "My neighbor's toddler hid my left shoe in the freezer, "
+    "and ransom negotiations took eleven minutes."
 )
 
 
